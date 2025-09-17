@@ -1,0 +1,53 @@
+{
+  "patients": [
+    {
+      "patientId": 1,
+      "patientName": "John Doe",
+      "gender": "Male",
+      "age": 17,
+      "phoneNumber": "8009734786",
+      "email": "john.doe@example.com",
+      "imageUrl": "assets/img/patient1.jpg",
+      "address": {
+        "street": "123 Main Street,devarabisnahalli",
+        "city": "Springfield",
+        "state": "NewYork",
+        "postalCode": "627043",
+        "country": "USA"
+      },
+      "medicalHistory": [
+        "hi hej",
+        "kmnfsa",
+        "adf"
+      ],
+      "status": "Active",
+      "dateOfBirth": "2007-12-12"
+    },
+    {
+      "patientId": 2,
+      "patientName": "Jane Smithdgsdgdwdw",
+      "gender": "Female",
+      "age": 22,
+      "phoneNumber": "8009734786",
+      "email": "jane.smith@example.com",
+      "imageUrl": "assets/img/patient2.jpg",
+      "address": {
+        "street": "456 Oak Avenue",
+        "city": "Shelbyville",
+        "state": "Apl",
+        "postalCode": "625653",
+        "country": "USA"
+      },
+      "dateOfBirth": "2002-12-12",
+      "medicalHistory": [
+        "dead",
+        "asfdf",
+        "asfdssafd",
+        "safsa",
+        "f",
+        "af",
+        "da"
+      ]
+    }
+  ]
+}
